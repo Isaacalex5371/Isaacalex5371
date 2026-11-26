@@ -105,13 +105,3 @@ I enjoy exploring different technologies, developing applications from frontend 
 </p>
 
 ---
-
-### 💡 My Philosophy
-
-<p align="center">
-  <i>"Great software isn't just written. It's understood, designed, built, and improved."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
