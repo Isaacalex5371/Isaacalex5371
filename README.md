@@ -39,6 +39,12 @@ I enjoy exploring different technologies, developing applications from frontend 
   <img src="https://skillicons.dev/icons?i=react,angular,html,css" />
 </p>
 
+**Mobile App Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" />
+</p>
+
 **Backend Development**
 
 <p>
